@@ -1072,7 +1072,7 @@ a {
 }
 
 .transaction-item:hover {
-    background: rgba(225, 55, 188, 0.3);
+    background: rgba(237, 211, 81, 0.4);
     transform: translateY(-2px)
 }
 
@@ -1765,7 +1765,7 @@ a {
 }
 
 .tab-btn.active img {
-    filter: brightness(0) saturate(100%) invert(26%) sepia(21%) saturate(5752%) hue-rotate(319deg) brightness(84%) contrast(91%);
+    filter: brightness(0) saturate(100%) invert(80%) sepia(21%) saturate(5752%) hue-rotate(319deg) brightness(84%) contrast(91%);
 }
 
 .modal-body {
@@ -4828,14 +4828,14 @@ button .mt-3 {
     --theme-primary: #DA6A00;
     --theme-primary-dark: #b39e00;
     --theme-primary-light: #DA6A00;
-    --theme-primary-alpha: rgba(225, 55, 188, 0.2);
+    --theme-primary-alpha: rgba(237, 211, 81, 0.46);
     --body_highlight_text_color: #0f0b33;
     --card_highlight_text_color: #DA6A00;
     --main_navigation_active_text_color: #DA6A00;
     --navigation_active_text_color: #DA6A00;
     --card_divider_color: #DA6A00;
     --scrollbar-thumb: #DA6A00;
-    --button_background_color: #DA6A00;
+    --button_background_color: linear-gradient(to right, #DA6A00, #b39e00);
     --gradient-primary: linear-gradient(135deg, #DA6A00 0%, #b39e00 100%);
     --hover-color: color-mix(in srgb, #DA6A00 80%, white 20%);
     --theme-secondary: #000000;
@@ -5637,7 +5637,7 @@ iframe {
 .page-link:hover {
     z-index: 2;
     text-decoration: none;
-    background-color: #3b82f6;
+    background-color: #963C00;
 }
 
 .page-link:focus {
@@ -5649,8 +5649,8 @@ iframe {
 .page-item.active .page-link {
     z-index: 3;
     color: #fff;
-    background-color: #3b82f6;
-    border-color: #3b82f6;
+    background-color: #963C00;
+    border-color: #963C00;
 }
 
 .page-item.disabled .page-link {
