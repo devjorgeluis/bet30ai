@@ -9,7 +9,6 @@ const Slideshow = () => {
             <video 
               src={VideoSlideshow} 
               autoPlay 
-              muted 
               loop 
               playsInline
               className="w-full h-full object-cover mask-gradient max-h-[70vh]"
