@@ -6,9 +6,9 @@ import 'swiper/css';
 import 'swiper/css/navigation';
 import 'swiper/css/pagination';
 
-import ImgSlide1 from "/src/assets/img/banner1.jpg";
-import ImgMobileSlide1 from "/src/assets/img/mobile-live-banner1.jpg";
-import ImgMobileSlide2 from "/src/assets/img/mobile-live-banner2.jpg";
+import ImgSlide1 from "/src/assets/img/banner1.png";
+import ImgMobileSlide1 from "/src/assets/img/mobile-live-banner1.png";
+import ImgMobileSlide2 from "/src/assets/img/mobile-live-banner2.png";
 
 
 const LiveCasinoSlideshow = () => {
