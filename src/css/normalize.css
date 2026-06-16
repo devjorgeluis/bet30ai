@@ -4759,6 +4759,12 @@ button .mt-3 {
     mask-repeat: no-repeat
 }
 
+@media (max-width: 500px) {
+    .swiper-slide img.mask-gradient {
+        max-height: 160px;
+    }
+}
+
 @keyframes pulse {
 
     0%,

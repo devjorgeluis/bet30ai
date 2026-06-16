@@ -10,7 +10,7 @@ import ImgSlide1 from "/src/assets/img/banner1.png";
 import ImgMobileSlide1 from "/src/assets/img/mobile-banner1.png";
 import ImgMobileSlide2 from "/src/assets/img/mobile-banner2.png";
 import ImgMobileSlide3 from "/src/assets/img/mobile-banner3.png";
-import ImgMobileSlide4 from "/src/assets/img/mobile-banner4.png";
+import ImgMobileSlide4 from "/src/assets/img/mobile-banner4.jpeg";
 
 
 const CasinoSlideshow = () => {
